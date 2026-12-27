@@ -1,5 +1,7 @@
 # Counterfactual analysis in R
 
+[Oligopod home](https://oligopod.github.io/ioverse/) · [Merger case studies](https://oligopod.github.io/ioverse/case-studies.html) · [Economic proofs](https://oligopod.github.io/ioverse/lean/)
+
 <img align="right" width="310" src="https://raw.githubusercontent.com/oligopod/ioverse/main/assets/standard-oil.jpg" alt="Standard Oil as an octopus reaching across industries and government buildings">
 
 **Oligopod** brings together seven R packages for counterfactual analysis in industrial organization. Together they form the **ioverse**.
